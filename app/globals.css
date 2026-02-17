@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-obsidian text-white;
+}
+
+.container {
+  @apply mx-auto max-w-7xl px-4;
+}
